@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Delius&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root
+{
+  /*Dark mode*/
+  --dar-Background: #222831;
+  --dar-color: #e0e2e1;
+  --dar-full-bg: #000000;
+
+  /*Light mode*/
+  --lig-Background: #FFF6F6;
+  --lig-color: #213C51;
+  --lig-full-bg: #ffffff;
+  --bold-font: "Sour Gummy", sans-serif;
+}
+
+body
+{
+  height: 100vh;
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--dar-full-bg);
+}
+
+.calculator-frame
+{
+  display: flex;
+  flex-direction: column;
+  height: clamp(500px , 500px + 10vw , 700px);
+  width: clamp(300px , 300px + 10vw , 430px);
+  padding: clamp(5px , 5px + 5vw , 15px);
+  border-radius: 9px;
+  background-color: var(--dar-Background);
+  row-gap: 20px;
+  box-shadow: 0px 1px 10px 1px var(--lig-full-bg);
+}
+.display-section
+{
+  width: 100%;
+  height: clamp(75px , 75px + 10vw , 110px);
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: inset 1px 1px 100px 10px var(--dar-full-bg);
+  border-radius: 5px;
+  border: none;
+}
+#display
+{
+  height: 80%;
+  width: 95%;
+  text-align: right;
+  padding: 0 10px;
+  font-size: clamp(1rem , 1rem + 10vw , 2rem);
+  font-weight: 700;
+  font-family: sans-serif;
+  outline: none;
+  background-color: var(--lig-color);
+  border: none;
+  color: var(--dar-color);
+  text-shadow: 0 1px var(--dar-Background);
+  
+}
+.buttons
+{
+  display: grid;
+  grid-template-columns: repeat(4 , 1fr);
+  grid-template-rows: repeat(5 , 1fr);
+  gap: clamp(10px , 10px + 10vw , 15px);
+  height: clamp(395px , 395px + 10vw , 540px);
+  place-content: center;
+}
+.buttons button
+{
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: clamp(1rem , 1rem + 7vw , 2rem);
+  align-content: center;
+  text-align: center;
+  aspect-ratio: 1;
+  width: clamp(50px , 50px + 10vw , 70px);
+  background-color: var(--lig-color);
+  color: var(--dar-color);
+  font-weight: 550;
+  box-shadow: -1px 1px var(--dar-Background);
+}
+#onoff
+{
+  font-size: 1.3rem;
+  background-color: #ff6868a8;
+}
