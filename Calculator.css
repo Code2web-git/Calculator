@@ -69,7 +69,7 @@ body
   border: none;
   color: var(--dar-color);
   text-shadow: 0 1px var(--dar-Background);
-  
+  transition: all.5s ease;
 }
 .buttons
 {
@@ -98,5 +98,7 @@ body
 #onoff
 {
   font-size: 1.3rem;
-  background-color: #ff6868a8;
+  background-color: #27c827b0;
+  box-shadow: -1px 0 5px black;
+  transition: all .5s ease;
 }
